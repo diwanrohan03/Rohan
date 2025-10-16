@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Rohan/static/css/main.76ad2b09.css",
+    "main.js": "/Rohan/static/js/main.0cc81b77.js",
+    "static/js/453.4f330e71.chunk.js": "/Rohan/static/js/453.4f330e71.chunk.js",
+    "index.html": "/Rohan/index.html",
+    "main.76ad2b09.css.map": "/Rohan/static/css/main.76ad2b09.css.map",
+    "main.0cc81b77.js.map": "/Rohan/static/js/main.0cc81b77.js.map",
+    "453.4f330e71.chunk.js.map": "/Rohan/static/js/453.4f330e71.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.76ad2b09.css",
+    "static/js/main.0cc81b77.js"
+  ]
+}
